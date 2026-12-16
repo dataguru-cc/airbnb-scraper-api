@@ -74,53 +74,151 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "url": "https://example.com/...",
-  "page": 0,
-  "adults": 0,
+  "query": "Paris, France",
+  "url": "https://www.airbnb.com/s/Paris--France/homes?room_types%5B%5D=Hotel+room&adults=2&checkin=2027-01-15&checkout=2027-01-18",
+  "page": 1,
+  "adults": 2,
   "date_range": {
-    "check_in": "string",
-    "check_out": "string"
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-18"
   },
-  "total_hotels_available": 0,
+  "total_hotels_available": 18,
   "hotels": [
     {
-      "hotel_id": "1234567890",
-      "room_listing_id": "1234567890",
-      "url": "https://example.com/...",
-      "hotel_name": "string",
-      "location": "string",
-      "room_name": "string",
-      "room_type_disclaimer": "string",
-      "rating": 0.0,
-      "reviews_count": 0,
-      "available_for_stay": false,
+      "hotel_id": "1684804326998336976",
+      "room_listing_id": "1663802454856894547",
+      "url": "https://www.airbnb.com/rooms/1663802454856894547",
+      "hotel_name": "Staycity Aparthotels Paris La Defense",
+      "location": "Hotel in Courbevoie",
+      "room_name": "Staycity Aparthotels Paris La Defense, Studio Apa.",
+      "room_type_disclaimer": "This discount is available because you are staying for 3 days.",
+      "rating": 4.78,
+      "reviews_count": 120,
+      "available_for_stay": true,
       "pricing": {
-        "display_total": "string",
-        "discounted_price": "string",
-        "original_price": "string",
-        "qualifier": "string",
+        "display_total": "$257 for 3 nights, originally $307",
+        "discounted_price": "$257",
+        "original_price": "$307",
+        "qualifier": "for 3 nights",
         "price_breakdown": [
           {
-            "description": "string",
-            "price": "string"
+            "description": "3 nights x $100.30",
+            "price": "$300.89"
+          },
+          {
+            "description": "Long stay discount",
+            "price": "-$50.14"
           }
         ]
       },
-      "latitude": 0.0,
-      "longitude": 0.0,
+      "latitude": 48.891,
+      "longitude": 2.2555,
       "badges": [
-        "string"
+        "Featured hotel"
       ],
       "promotions": [
-        "string"
+        "+$37 Airbnb credit",
+        "Free cancellation options"
       ],
       "photos": [
-        "https://example.com/..."
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1684804326998336976/original/d404ac4f-e059-4ecf-8a4e-c037cbb998d0.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1684804326998336976/original/68c1bcdf-a855-4f1f-ae21-5db62e9147fe.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1684804326998336976/original/559d5343-d6f9-4ee4-b35b-976f5ff19e31.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1684804326998336976/original/c7291089-e727-4d70-90f4-6454ceffb2f6.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1684804326998336976/original/64353835-d1bf-4405-ad5c-2b03d6b7414d.jpeg"
+      ]
+    },
+    {
+      "hotel_id": "1608222363883886785",
+      "room_listing_id": "1268079887316004260",
+      "url": "https://www.airbnb.com/rooms/1268079887316004260",
+      "hotel_name": "Lilas Blanc",
+      "location": "Hotel in 15th Arrondissement",
+      "room_name": "Lilas Blanc, Comfort Room",
+      "room_type_disclaimer": "Comfort Room",
+      "rating": 4.66,
+      "reviews_count": 663,
+      "available_for_stay": true,
+      "pricing": {
+        "display_total": "$437 for 3 nights",
+        "discounted_price": null,
+        "original_price": null,
+        "qualifier": "for 3 nights",
+        "price_breakdown": [
+          {
+            "description": "3 nights x $133.48",
+            "price": "$400.43"
+          },
+          {
+            "description": "Resort fee",
+            "price": "$35.64"
+          }
+        ]
+      },
+      "latitude": 48.8483,
+      "longitude": 2.2983,
+      "badges": [
+        "Featured hotel"
+      ],
+      "promotions": [
+        "+$60 Airbnb credit",
+        "Pay $0 today",
+        "Free cancellation"
+      ],
+      "photos": [
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1608222363883886785/original/37b6f161-6437-4f85-9ee5-d43411bb2fa6.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1608222363883886785/original/8ba88c30-beef-4995-a711-081d9de47a7d.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1608222363883886785/original/5d2c858c-f935-4a30-991f-a3dfd66ecc73.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1608222363883886785/original/1c4351b9-d0b4-4f2c-ac9c-71a79d81dcd9.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1608222363883886785/original/cce6b824-3ea9-4b19-865e-6cf1b9b0e1ea.jpeg"
+      ]
+    },
+    {
+      "hotel_id": "1639144382188417712",
+      "room_listing_id": "1608075935866617920",
+      "url": "https://www.airbnb.com/rooms/1608075935866617920",
+      "hotel_name": "Hotel Beaugency",
+      "location": "Hotel in 7th Arrondissement",
+      "room_name": "Hotel Beaugency, The classic double",
+      "room_type_disclaimer": "The classic double",
+      "rating": 4.73,
+      "reviews_count": 147,
+      "available_for_stay": true,
+      "pricing": {
+        "display_total": "$565 for 3 nights",
+        "discounted_price": null,
+        "original_price": null,
+        "qualifier": "for 3 nights",
+        "price_breakdown": [
+          {
+            "description": "3 nights x $176.13",
+            "price": "$528.38"
+          },
+          {
+            "description": "Resort fee",
+            "price": "$35.64"
+          }
+        ]
+      },
+      "latitude": 48.8567,
+      "longitude": 2.3073,
+      "badges": [
+        "Featured hotel"
+      ],
+      "promotions": [
+        "+$79 Airbnb credit",
+        "Pay $0 today",
+        "Free cancellation"
+      ],
+      "photos": [
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1639144382188417712/original/a43df998-2f0f-4ee7-a673-08787a722361.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1639144382188417712/original/5f56156e-6c6f-4172-bf1c-4a8b258a92fe.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1639144382188417712/original/9232f797-020d-4f41-81bb-836ac69ccd67.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1639144382188417712/original/b10958fb-eb80-4645-a117-6c7e0b140bdd.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1639144382188417712/original/fb956ce0-52a9-45c5-bd73-98c50df165bf.jpeg"
       ]
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -166,35 +264,86 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "url": "https://example.com/...",
-  "page": 0,
-  "check_in": "string",
-  "check_out": "string",
-  "total_results": 0,
+  "query": "Orlando, FL",
+  "url": "https://www.airbnb.com/s/Orlando--FL/homes?room_types%5B%5D=Entire+home%2Fapt&checkin=2027-01-15&checkout=2027-01-18",
+  "page": 1,
+  "check_in": "2027-01-15",
+  "check_out": "2027-01-18",
+  "total_results": 18,
   "results": [
     {
-      "listing_id": "1234567890",
-      "url": "https://example.com/...",
-      "title": "string",
-      "subtitle": "string",
-      "rating": 0.0,
-      "reviews_count": 0,
-      "display_price": "string",
-      "discounted_price": "string",
-      "original_price": "string",
-      "price_qualifier": "string",
-      "latitude": 0.0,
-      "longitude": 0.0,
+      "listing_id": "4806365",
+      "url": "https://www.airbnb.com/rooms/4806365",
+      "title": "Condo in Kissimmee",
+      "subtitle": "Resort villa with a jacuzzi, pools, a water park, and a fully equipped kitchen",
+      "rating": 4.87,
+      "reviews_count": 613,
+      "display_price": "$256 for 3 nights, originally $360",
+      "discounted_price": "$256",
+      "original_price": "$360",
+      "price_qualifier": "for 3 nights",
+      "latitude": 28.32996,
+      "longitude": -81.59747,
       "badges": [
-        "string"
+        "Guest favorite"
       ],
       "photos": [
-        "https://example.com/..."
+        "https://a0.muscache.com/im/pictures/1c92a0e1-ef4f-439d-8d66-e25d6eacdc7f.jpg",
+        "https://a0.muscache.com/im/pictures/c055dbc3-4d97-4fb5-9b0a-c3750226a37d.jpg",
+        "https://a0.muscache.com/im/pictures/ad8b4a00-caf9-4a15-af0b-311b9e6fb280.jpg",
+        "https://a0.muscache.com/im/pictures/4b8e44ed-22c1-436c-a291-513978d9f062.jpg",
+        "https://a0.muscache.com/im/pictures/b038c05b-3003-4047-81e4-c21c2f35bfbf.jpg"
+      ]
+    },
+    {
+      "listing_id": "963623512870881244",
+      "url": "https://www.airbnb.com/rooms/963623512870881244",
+      "title": "Tiny home in Kissimmee",
+      "subtitle": "Brand-new 2BR/2BA tiny home, with a pool, a clubhouse, and free parking",
+      "rating": 4.95,
+      "reviews_count": 132,
+      "display_price": "$352 for 3 nights, originally $387",
+      "discounted_price": "$352",
+      "original_price": "$387",
+      "price_qualifier": "for 3 nights",
+      "latitude": 28.3274,
+      "longitude": -81.3891,
+      "badges": [
+        "Guest favorite"
+      ],
+      "photos": [
+        "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6OTYzNjIzNTEyODcwODgxMjQ0/original/2c26adb5-8f40-48b9-b103-ab66b3a23854.jpeg",
+        "https://a0.muscache.com/im/pictures/hosting/Hosting-963623512870881244/original/47cdd994-8d3a-4cbb-91e6-97785682fc1a.png",
+        "https://a0.muscache.com/im/pictures/hosting/Hosting-963623512870881244/original/b94be6dd-9820-4bda-aff9-9974c5440817.png",
+        "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6OTYzNjIzNTEyODcwODgxMjQ0/original/26e2322b-abe1-4935-a29e-a9be7c09880f.jpeg",
+        "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6OTYzNjIzNTEyODcwODgxMjQ0/original/267c4b60-a231-4378-8e13-82b83b80c9fe.jpeg"
+      ]
+    },
+    {
+      "listing_id": "23066558",
+      "url": "https://www.airbnb.com/rooms/23066558",
+      "title": "Condo in Kissimmee",
+      "subtitle": "Resort stay with a pool, a jetted tub, free parking, and a work desk",
+      "rating": 4.72,
+      "reviews_count": 238,
+      "display_price": "$220 for 3 nights, originally $318",
+      "discounted_price": "$220",
+      "original_price": "$318",
+      "price_qualifier": "for 3 nights",
+      "latitude": 28.3315,
+      "longitude": -81.5967,
+      "badges": [
+        "Superhost"
+      ],
+      "photos": [
+        "https://a0.muscache.com/im/pictures/82eb352d-3126-432d-9e77-80e2a883f1e6.jpg",
+        "https://a0.muscache.com/im/pictures/a8bf825f-e450-4e47-9c3d-e3e32667ff24.jpg",
+        "https://a0.muscache.com/im/pictures/79a07c8c-c723-4a8d-8b3e-b08f85d222d9.jpg",
+        "https://a0.muscache.com/im/pictures/ef258bcf-8231-4e72-9c78-6fba9e96eac2.jpg",
+        "https://a0.muscache.com/im/pictures/3a3a6832-9ff0-4af1-8e77-a3c53bdfbd77.jpg"
       ]
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -239,37 +388,54 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "listing_id": "1234567890",
-  "url": "https://example.com/...",
-  "property_name": "string",
-  "overall_rating": 0.0,
-  "total_reviews": 0,
+  "listing_id": "49427482",
+  "url": "https://www.airbnb.com/rooms/49427482",
+  "property_name": "Super Mario's Sky Suite - Epic Universe 3 BD SUITE",
+  "overall_rating": 4.96,
+  "total_reviews": 205,
   "guest_reviews": {
-    "cleanliness_rating": 0.0,
-    "accuracy_rating": 0.0,
-    "communication_rating": 0.0,
-    "location_rating": 0.0,
-    "check_in_rating": 0.0,
-    "value_rating": 0.0,
-    "rating_distribution": {},
+    "cleanliness_rating": 5.0,
+    "accuracy_rating": 5.0,
+    "communication_rating": 4.9,
+    "location_rating": 5.0,
+    "check_in_rating": 5.0,
+    "value_rating": 4.9,
+    "rating_distribution": {
+      "5": 0.9658536585365853,
+      "4": 0.024390243902439025,
+      "3": 0.00975609756097561,
+      "2": 0,
+      "1": 0
+    },
     "guests_mention": [
       {
-        "mention": "string",
-        "count": 0
+        "mention": "Family",
+        "count": 76
+      },
+      {
+        "mention": "Pool",
+        "count": 26
       }
     ],
     "first_page_reviews": [
       {
-        "reviewer": "string",
-        "location": "string",
-        "rating": "string",
-        "stay_info": "string",
-        "room_stayed": "string",
-        "comment": "string"
+        "reviewer": "Alex",
+        "location": "Austin, Texas",
+        "rating": "5 stars",
+        "stay_info": "2 weeks ago · Stayed with kids",
+        "room_stayed": "",
+        "comment": "We had an absolutely amazing 5-day stay at this condo! Everything exceeded our expectations—the place was spotless, super comfortable, and had everything we needed… We had an absolutely amazing 5-day stay at this condo! Everything exceeded our expectations—the place was spotless, super comfortable, and had everything we needed to feel right at home. Great location, smooth check-in, and wonderful…"
+      },
+      {
+        "reviewer": "Christi",
+        "location": "3 years on Airbnb",
+        "rating": "5 stars",
+        "stay_info": "6 days ago · Stayed a few nights",
+        "room_stayed": "",
+        "comment": "This condo was so cute & exceptionally clean! It was 15-20 mins from all the Disney parks, had food places, Publix, coffee, whatever you need within walking distance. Victor was so nice… This condo was so cute & exceptionally clean! It was 15-20 mins from all the Disney parks, had food places, Publix, coffee, whatever you need within walking distance. Victor was so nice & responsive! My boys…"
       }
     ]
   },
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -314,83 +480,122 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "property_id": "1234567890",
-  "url": "https://example.com/...",
-  "title": "string",
-  "description": "string",
-  "property_type": "string",
+  "property_id": "49427482",
+  "url": "https://www.airbnb.com/rooms/49427482",
+  "title": "Super Mario's Sky Suite - Epic Universe 3 BD SUITE",
+  "description": "Dec 15, 2026 · Entire condo · Welcome to your ultimate Nintendo getaway where every room is artfully and thoughtfully designed with a unique Super Mario theme. From custom decor...",
+  "property_type": "Entire condo in Orlando, Florida",
   "rating_metrics": {
-    "overall_rating": 0.0,
-    "total_reviews": 0,
-    "cleanliness_rating": 0.0,
-    "accuracy_rating": 0.0,
-    "check_in_rating": 0.0,
-    "communication_rating": 0.0,
-    "location_rating": 0.0,
-    "value_rating": 0.0
+    "overall_rating": 4.96,
+    "total_reviews": 205,
+    "cleanliness_rating": 5.0,
+    "accuracy_rating": 5.0,
+    "check_in_rating": 5.0,
+    "communication_rating": 4.9,
+    "location_rating": 5.0,
+    "value_rating": 4.9
   },
   "guests_mention": [
     {
-      "mention": "string",
-      "count": 0
+      "mention": "Family",
+      "count": 76
+    },
+    {
+      "mention": "Pool",
+      "count": 26
+    },
+    {
+      "mention": "Decor",
+      "count": 42
     }
   ],
   "first_page_reviews": [
     {
-      "reviewer": "string",
-      "location": "string",
-      "rating": "string",
-      "stay_info": "string",
-      "room_stayed": "string",
-      "comment": "string"
+      "reviewer": "Alex",
+      "location": "Austin, Texas",
+      "rating": "5 stars",
+      "stay_info": "2 weeks ago · Stayed with kids",
+      "room_stayed": "",
+      "comment": "We had an absolutely amazing 5-day stay at this condo! Everything exceeded our expectations—the place was spotless, super comfortable, and had everything we needed… We had an absolutely amazing 5-day stay at this condo! Everything exceeded our expectations—the place was spotless, super comfortable, and had everything we needed to feel right at home. Great location, smooth check-in, and wonderful…"
+    },
+    {
+      "reviewer": "Christi",
+      "location": "3 years on Airbnb",
+      "rating": "5 stars",
+      "stay_info": "6 days ago · Stayed a few nights",
+      "room_stayed": "",
+      "comment": "This condo was so cute & exceptionally clean! It was 15-20 mins from all the Disney parks, had food places, Publix, coffee, whatever you need within walking distance. Victor was so nice… This condo was so cute & exceptionally clean! It was 15-20 mins from all the Disney parks, had food places, Publix, coffee, whatever you need within walking distance. Victor was so nice & responsive! My boys…"
+    },
+    {
+      "reviewer": "Ryan",
+      "location": "Port Charlotte, Florida",
+      "rating": "5 stars",
+      "stay_info": "October 2026 · Stayed with kids",
+      "room_stayed": "",
+      "comment": "Amazing! The whole place was very well thought out for its Mario theme. Our 6 year old was so happy. Highly recommend."
     }
   ],
   "property_attributes": {
-    "max_guest_capacity": 0,
-    "bedroom_count": 0,
-    "bed_count": 0,
-    "bathroom_count": 0.0,
+    "max_guest_capacity": 6,
+    "bedroom_count": 3,
+    "bed_count": 4,
+    "bathroom_count": 2.0,
     "sleeping_arrangements": [
       {
-        "room": "string",
-        "beds": "string"
+        "room": "Bedroom 1",
+        "beds": "1 king bed"
+      },
+      {
+        "room": "Bedroom 2",
+        "beds": "1 king bed"
       }
     ],
     "amenity_checklist": {
-      "wifi": false,
-      "pool": false,
-      "kitchen": false,
+      "wifi": true,
+      "pool": true,
+      "kitchen": true,
       "hot_tub": false,
       "ev_charger": false,
-      "air_conditioning": false,
-      "free_parking": false,
-      "dedicated_workspace": false
+      "air_conditioning": true,
+      "free_parking": true,
+      "dedicated_workspace": true
     },
     "all_amenities": [
-      "string"
+      "Courtyard view",
+      "Garden view",
+      "Lake access",
+      "Kitchen",
+      "Wifi"
     ],
     "house_rules": [
-      "string"
+      "Up to 6 overnight guests",
+      "No pets",
+      "No smoking: Including vaping and e-cigarettes",
+      "No parties or events",
+      "During the stay: Before checkout, please make sure all dishes are washed.\nTrash is picked up daily in the afternoon—simply place your trash in the large brown bin located just outside the front door. To help maintain cleanliness, please avoid leaving excessive trash. If there is more than one standard 13-gallon bag of trash, it is considered excessive and should be removed by the guest. Any…"
     ]
   },
   "location": {
-    "display_location": "string"
+    "display_location": "Orlando, Florida, United States"
   },
   "host_or_hotel_management": {
-    "name": "string",
-    "superhost": false,
-    "verified": false,
-    "response_rate_pct": 0,
-    "response_time": "string",
-    "years_hosting": 0,
-    "total_reviews": 0,
-    "rating": 0.0,
-    "profile_picture": "https://example.com/..."
+    "name": "Victor",
+    "superhost": true,
+    "verified": true,
+    "response_rate_pct": 94,
+    "response_time": "Responds within an hour",
+    "years_hosting": 5,
+    "total_reviews": 205,
+    "rating": 4.96,
+    "profile_picture": "https://a0.muscache.com/im/pictures/user/d0617159-6f25-4a52-a9d6-c6798cf3640d.jpg"
   },
   "photos": [
-    "https://example.com/..."
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0Mjc0ODI=/original/e0260f9f-8c89-41e7-a6ee-60c3ffa1bb9f.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0Mjc0ODI=/original/9a3a159b-d780-4e1b-ac2e-3e0869c9d8ae.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0Mjc0ODI=/original/f54a45e8-fbb9-49a5-b0a5-5f34dec44c1c.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0Mjc0ODI=/original/58830300-fd2e-4576-a173-98a6f1911247.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0Mjc0ODI=/original/ace444a9-13c2-40ca-893f-8e6b66f0165a.jpeg"
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
