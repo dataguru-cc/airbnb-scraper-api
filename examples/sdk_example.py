@@ -1,10 +1,10 @@
 """Airbnb scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's Airbnb APIs and prints the JSON they return:
-  - Airbnb Hotels Search: $0.0012 per successful request ($1.20 per 1,000)
-  - Airbnb Search: $0.0012 per successful request ($1.20 per 1,000)
-  - Airbnb Listing Reviews: $0.02 per successful request ($20.00 per 1,000)
-  - Airbnb Property Details: $0.02 per successful request ($20.00 per 1,000)
+  - Airbnb Hotels Search: $0.0008 per successful request ($0.80 per 1,000)
+  - Airbnb Search: $0.0008 per successful request ($0.80 per 1,000)
+  - Airbnb Listing Reviews: $0.0025 per successful request ($2.50 per 1,000)
+  - Airbnb Property Details: $0.0025 per successful request ($2.50 per 1,000)
 
 Setup:
     pip install -r requirements.txt
