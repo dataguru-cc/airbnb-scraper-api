@@ -47,7 +47,7 @@ Search boutique and hotel listings on Airbnb with ratings, pricing, and availabi
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/airbnb/hotels`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/airbnb-hotels/
 - Documentation: https://dataguru.cc/documentation/airbnb-hotels/
 
@@ -238,7 +238,7 @@ Search homes and vacation rentals on Airbnb by location, dates, and guests.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/airbnb/search`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/airbnb-search/
 - Documentation: https://dataguru.cc/documentation/airbnb-search/
 
@@ -363,7 +363,7 @@ Extract guest reviews, ratings, comments, and reviewer profiles for an Airbnb li
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/airbnb/reviews`
 - Price: $0.0025 per successful request ($2.50 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/airbnb-reviews/
 - Documentation: https://dataguru.cc/documentation/airbnb-reviews/
 
@@ -455,7 +455,7 @@ Get detailed listing info for an Airbnb home including title, price, bedrooms, r
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/airbnb/details`
 - Price: $0.0025 per successful request ($2.50 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/airbnb-details/
 - Documentation: https://dataguru.cc/documentation/airbnb-details/
 
